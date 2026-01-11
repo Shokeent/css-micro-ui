@@ -1,0 +1,54 @@
+.pricing {
+  display: grid;
+  gap: 14px;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+}
+
+.plan {
+  position: relative;
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  padding: 16px;
+  background: rgba(255,255,255,0.04);
+}
+
+.plan h2 { margin: 0 0 8px; font-size: 18px; }
+.price { font-size: 30px; font-weight: 800; }
+.price span { font-size: 14px; color: var(--muted); margin-left: 6px; }
+
+.plan ul {
+  margin: 12px 0 14px;
+  padding-left: 18px;
+  color: var(--muted);
+}
+
+.btn {
+  width: 100%;
+  padding: 12px 14px;
+  border-radius: 12px;
+  border: 1px solid var(--border);
+  background: rgba(255,255,255,0.08);
+  color: var(--text);
+  cursor: pointer;
+}
+
+.btn:hover {
+  background: rgba(255,255,255,0.12);
+}
+
+.featured {
+  background: rgba(255,255,255,0.07);
+  box-shadow: 0 12px 30px rgba(0,0,0,0.35);
+  transform: translateY(-2px);
+}
+
+.badge {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  font-size: 12px;
+  padding: 6px 10px;
+  border-radius: 999px;
+  border: 1px solid var(--border);
+  background: rgba(255,255,255,0.10);
+}
